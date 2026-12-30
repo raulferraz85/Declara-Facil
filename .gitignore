@@ -1,0 +1,5 @@
+# Comprovantes reais nunca vão para o repositório
+comprovantes/*
+!comprovantes/informe-exemplo.pdf
+# Arquivo temporário do Excel
+~$*
